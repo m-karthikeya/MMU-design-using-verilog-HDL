@@ -1,0 +1,14 @@
+# Icarus Verilog compiled executables
+*.vvp
+
+# GTKWave simulation dump files
+*.vcd
+
+# Log files
+*.log
+*.jou
+*.pb
+
+# OS generated hidden files
+.DS_Store
+Thumbs.db
